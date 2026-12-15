@@ -1,0 +1,33 @@
+ÁUREA FINANZAS - V1 (prototipo funcional)
+
+CONTENIDO
+index.html, styles.css, app.js, manifest.webmanifest, sw.js, icon.svg
+
+INSTALACIÓN EN IPHONE
+1. Publica TODOS los archivos juntos en un sitio HTTPS (por ejemplo GitHub Pages).
+2. Abre el enlace publicado desde Safari.
+3. Usa Compartir > Agregar a pantalla de inicio.
+4. Abre Áurea desde el icono. Permite que termine de cargar antes de desconectarte.
+
+DATOS
+Se almacenan localmente en IndexedDB del navegador/PWA, no en el servidor.
+Exporta un respaldo JSON desde Configuración y guárdalo en Archivos/iCloud.
+La exportación CSV puede abrirse en Excel.
+
+ALCANCE V1
+Registro manual, ingresos/gastos, cuentas, presupuestos, recurrencias básicas,
+confirmación/modificación/rechazo de ocurrencias, flujo gráfico, historial,
+desglose de compras, plantillas reutilizables, bloqueos mensuales y respaldos.
+
+LIMITACIONES CONOCIDAS
+- No hay push programado a las 12:00; hay avisos internos al abrir la app.
+- No hay conexión bancaria.
+- El gráfico de saldo es orientativo; la conciliación histórica y la
+  simulación de escenarios quedan para una versión posterior.
+- Las reglas avanzadas de ventanas de fechas y feriados no están incluidas.
+- La categoría de las líneas de productos usa Alimentación por defecto;
+  edición individual avanzada pendiente.
+- No hay transferencias entre cuentas en esta primera entrega.
+- Los meses bloqueados impiden edición desde el detalle, pero el control
+  completo de operaciones cruzadas y reconciliación se reforzará después.
+- Los datos locales pueden perderse si iOS elimina el almacenamiento.
